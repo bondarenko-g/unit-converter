@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Unit Converter</h1>
+
+    <form id="converterForm">
+      <label>Category</label>
+      <select name="category" id="categorySelect" required>
+        <option value="length">Length</option>
+        <option value="temperature">Temperature</option>
+        <option value="weight">Weight</option>
+      </select>
+
+      <label>Value</label>
+      <input type="number" name="value" step="any" required>
+
+      <label>From Unit</label>
+      <select name="from_unit" id="fromUnit" required></select>
+
+      <label>To Unit</label>
+      <select name="to_unit" id="toUnit" required></select>
+
+      <button type="submit">Convert</button>
+    </form>
+
+    <div id="resultBox" class="hidden">
+      <h2 id="resultText"></h2>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
