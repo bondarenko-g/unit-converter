@@ -1,19 +1,19 @@
-# 🔄 Unit Converter
+# Unit Converter
 
-## 📖 Description
+## Description
 A simple and efficient unit converter application that allows users to convert between various units of measurement.
 
-## ✨ Features
-- 🔢 Convert between multiple unit types (length, weight, temperature)
-- 🖥️ User-friendly interface
-- ⚡ Fast and accurate conversions
-- 📱 Responsive design
+## Features
+- Convert between multiple unit types (length, weight, temperature)
+- User-friendly interface
+- Fast and accurate conversions
+- Responsive design
 
 ## Technologies Used
-- 🐍 Python, FastAPI 
-- 🌐 HTML, CSS, JavaScript
+- Python, FastAPI 
+- HTML, CSS, JavaScript
 
-## 🚀 Setup and Installation
+## Setup and Installation
 1. Clone the repository:
    ```bash
    git clone https://github.com/bondarenko-g/unit-converter.git
@@ -32,7 +32,7 @@ A simple and efficient unit converter application that allows users to convert b
    ```
 The application will be served at `http://127.0.0.1:8000`
 
-## 🐳 Running as a Docker container
+## Running as a Docker container
 1. Build the Docker image:
    ```bash
    docker build -t unit-converter .
@@ -48,7 +48,7 @@ The application will be served at `http://127.0.0.1:8000`
 3. Enter the value and select the units to convert from and to.
 4. View the converted result instantly. ⚡
 
-## 🤝 Contributing
+## Contributing
 Feel free to contribute or suggest improvements!
 
 

@@ -1,4 +1,3 @@
-import os
 from fastapi.staticfiles import StaticFiles
 import uvicorn
 
